@@ -1,0 +1,12 @@
+/target/
+.empryo/
+docs/codebase-map/
+*.tmp
+*.db
+*.db-shm
+*.db-wal
+*.key
+vault.json
+bot.json
+.env
+.env.*
